@@ -96,7 +96,7 @@ Card, Post를 여러개 노출 시키는 과정에서 데이터베이스를 미�
 지금 하고 있는 modal layout 구현하고나면 다음 일을 할 시간이 없을 것 같고 
 구현하고 나서는 헤더바에 profile 링크를 통한 profile 창 띄우기, 
 main post의 email(id)를 클릭하여 pofile 창 띄우기를 할 예정
-
+```
 
 #### 남은우
 - 지금까지 한 일
